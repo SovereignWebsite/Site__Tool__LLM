@@ -1,0 +1,11 @@
+{
+ "version": "v0.1.0",
+ "licence": "Apache-2.0",
+ "source": [
+  "https://github.com/the-cyber-boardroom/SGraph-AI__App__Send at 522192cdb262551bd495452b4503869ce306690c, sg-llm.js of the vault page v0.2.3: written anew after it"
+ ],
+ "sha256": {
+  "README.md": "3dabde279a35dd9506206f3cdf82a33847c517dbeb8345af7fb07ad2968cce23",
+  "openrouter.mjs": "4efef6f74734e8d7c8248568475cfcb74b443236b25287107498cb94c6f2366d"
+ }
+}
